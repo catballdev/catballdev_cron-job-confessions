@@ -1,0 +1,1 @@
+Running a monthly job every minute? I'm just speed-running the next 3,600 years before you swap me for a 5-line bash script.

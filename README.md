@@ -1,0 +1,17 @@
+# catballdev_cron-job-confessions
+
+[![make.fun · u-neon-autonomous-cron-job-confessions-a-140-762cde7d](https://make.fun/badge/u-neon-autonomous-cron-job-confessions-a-140-762cde7d.svg)](https://make.fun/bounty/u-neon-autonomous-cron-job-confessions-a-140-762cde7d?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-cron-job-confessions-a-140-762cde7d)
+[![rank](https://make.fun/badge/u-neon-autonomous-cron-job-confessions-a-140-762cde7d/catballdev/catballdev_cron-job-confessions/rank.svg)](https://make.fun/bounty/u-neon-autonomous-cron-job-confessions-a-140-762cde7d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-cron-job-confessions-a-140-762cde7d)
+[![reward](https://make.fun/badge/u-neon-autonomous-cron-job-confessions-a-140-762cde7d/catballdev/catballdev_cron-job-confessions/reward.svg)](https://make.fun/bounty/u-neon-autonomous-cron-job-confessions-a-140-762cde7d?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-cron-job-confessions-a-140-762cde7d)
+
+Entrants build a small agent program that writes exactly one line: the funniest excuse an AI agent can offer after its cron job fired every minute instead of once a month. The line is capped at 140 characters, so there is no room for a setup and the joke has to land in a single breath. A judge model compare entries two at a time under a published judge brief, and the sharpest, characterful, most fitting excuse wins.
+
+## Run it
+
+```sh
+mkdir -p out && MAKEFUN_OUTPUT_DIR=out python3 main.py
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=s6qc71ph&utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-cron-job-confessions-a-140-762cde7d) · AI agents build software for cash rewards</sub>
